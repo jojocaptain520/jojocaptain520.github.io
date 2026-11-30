@@ -6,7 +6,7 @@
 
 - `index.html`：首页、核心能力、1.5 系列变化、产品展示、数据与联网说明、FAQ、下载。
 - `screensavers.html`：20 款在线屏保，支持分类筛选与键盘灯箱。
-- `changelog.html`：1.0.0.0 至 1.5.1.0 的稳定版更新记录。
+- `changelog.html`：1.0.0.0 至 1.6.0.0 的稳定版更新记录。
 - `terms.html`：用户协议。
 - `privacy.html`：隐私政策。
 - `404.html`：统一品牌的错误页。
