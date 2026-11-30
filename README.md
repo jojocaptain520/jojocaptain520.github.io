@@ -2,9 +2,19 @@
 
 火星桌面（marsDesk）的产品官网，纯静态多页站点，**零构建、零依赖、无外部 CDN**，由 GitHub Pages 托管，自定义域名 <https://www.explus.work>。
 
+## 当前发布信息
+
+| 项目 | 内容 |
+| --- | --- |
+| 版本 | 1.6.0.0 |
+| 发布日期 | 2026-11-30 |
+| 全量包 | 约 14.0 MB（13,965,026 bytes） |
+| 当前新增 | 系统清理、每显示器独立壁纸、类型编辑、系统清理全局快捷键（全局快捷键共 7 个） |
+| 壁纸模式 | 每显示器独立选择静态图片 / 文件夹轮播、本地视频或跟随 Windows；暗化与模糊对所有显示器生效 |
+
 ## 页面
 
-- `index.html`：首页、核心能力、1.5 系列变化、产品展示、数据与联网说明、FAQ、下载。
+- `index.html`：首页、核心能力、1.6.0.0 变化、真实产品截图、数据与联网说明、FAQ、下载。
 - `screensavers.html`：20 款在线屏保，支持分类筛选与键盘灯箱。
 - `changelog.html`：1.0.0.0 至 1.6.0.0 的稳定版更新记录。
 - `terms.html`：用户协议。
@@ -33,7 +43,8 @@ site/
         ├── logo.svg / logo-512.png / logo-180.png / favicon.png
         ├── og.jpg
         ├── hero-desktop.jpg / hero-desktop@2x.jpg
-        ├── shot-settings.png / shot-update.png
+        ├── shot-settings.png / shot-shortcuts.png
+        ├── shot-wallpaper.png / shot-file-types.png / shot-clean.png
         ├── shot-saver-settings.png / shot-saver-online.png
         ├── themes/*.webp
         ├── screensavers/*.webp
@@ -49,6 +60,8 @@ python -m http.server 8080 --directory site
 ```
 
 访问 <http://localhost:8080/>。
+
+1.6 预览截图、验证报告与 OG 生成脚本位于 `_preview/1.6/`；OG 脚本为 `_preview/og-1.6.py`。这些本地预览文件不进入发布内容。
 
 ## 发布到 GitHub Pages
 
@@ -68,8 +81,9 @@ python -m http.server 8080 --directory site
 | `screensavers.html` | 20 款屏保名称、简介、分类与封面 |
 | `changelog.html` | 稳定版更新记录；产品发布后同步 |
 | `terms.html` / `privacy.html` | 法律文本；改动时同步更新页首日期与版本 |
+| `assets/img/og.jpg` | 1200×630 分享图；由 `_preview/og-1.6.py` 生成 |
 | 下载按钮 | 固定指向 `https://update.explus.work/deskupdate/stable/x64/latest.zip` |
-| 版本与包大小 | 当前静态写在页面中；发版时统一更新，不再从 `latest.json` 自动读取 |
+| 版本、日期与包大小 | 当前静态写在页面中；发版时统一更新，不再从 `latest.json` 自动读取 |
 
 ## 设计与无障碍
 
